@@ -1,0 +1,13 @@
+# Instagram data exports
+followers_1.json
+following.json
+*.zip
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# macOS
+.DS_Store
